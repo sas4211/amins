@@ -1,0 +1,66 @@
+<nav class="global-nav">
+  <a href="index.html" class="nav-brand" aria-label="AMINS Homepage">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+      <defs>
+        <linearGradient id="AMINS-logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="var(--accent-color)"/>
+          <stop offset="100%" stop-color="var(--rose-accent)"/>
+        </linearGradient>
+      </defs>
+      <path d="M16 2C9 9 4 16 4 23C4 28 8 30 13 30C19 30 19 24 16 20C13 16 11 12 16 2Z" fill="url(#AMINS-logo-grad)" opacity="0.95"/>
+      <path d="M16 2C23 9 28 16 28 23C28 28 24 30 19 30C13 30 13 24 16 20C19 16 21 12 16 2Z" fill="url(#AMINS-logo-grad)" opacity="0.8"/>
+    </svg>
+    <span>AMINS</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Brand Hub</a></li>
+    <li class="dropdown-container">
+      <a href="#" class="dropdown-trigger" aria-haspopup="true" aria-expanded="false" onclick="event.preventDefault();">
+        Solutions
+        <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <div class="mega-menu">
+        <div class="mega-menu-grid">
+          <a href="website-engineering/index.html" class="mega-card">
+            <div class="mega-card-image-container">
+              <img src="assets/images/web-engineering-preview.png" alt="Enterprise Web Architecture" class="mega-card-img">
+              <div class="mega-card-overlay"></div>
+            </div>
+            <div class="mega-card-content">
+              <h5>Web Engineering</h5>
+              <p>High-performance, micro-frontend corporate systems and custom platforms.</p>
+            </div>
+          </a>
+          <a href="advanced-seo/index.html" class="mega-card">
+            <div class="mega-card-image-container">
+              <img src="assets/images/advanced-seo-preview.png" alt="Advanced SEO Systems" class="mega-card-img">
+              <div class="mega-card-overlay"></div>
+            </div>
+            <div class="mega-card-content">
+              <h5>Programmatic SEO</h5>
+              <p>Scalable content indexation with sub-second core performance metrics.</p>
+            </div>
+          </a>
+          <a href="ai-workflows/index.html" class="mega-card">
+            <div class="mega-card-image-container">
+              <img src="assets/images/ai-workflows-preview.png" alt="AI Workflow Automation" class="mega-card-img">
+              <div class="mega-card-overlay"></div>
+            </div>
+            <div class="mega-card-content">
+              <h5>AI Workflows</h5>
+              <p>Autonomous AI agents and integrated cognitive operations pathways.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </li>
+    <li><a href="research-lab/science-of-clean-code.html">Research Lab</a></li>
+  </ul>
+  <a href="#" class="nav-cta" id="nav-cta-discovery" onclick="event.preventDefault(); document.getElementById('chatbot-trigger-btn').click();" aria-label="Open Scheduling Chatbot">Schedule Discovery</a>
+</nav>
+
+
+
+

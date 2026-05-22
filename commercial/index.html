@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Digital Solutions & Cognitive Infrastructure | AMINS</title>
+    <meta name="description" content="Decoupled frontend architectures, programmatic SEO, and advanced autonomous AI agent workflows for enterprise operations.">
+    
+    <!-- Design Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Global Brand Style Tokens -->
+    <style>
+        :root {
+            --bg-obsidian: #0B0B0C;
+            --text-clinical: #F8F9FA;
+            --text-muted: #8E9196;
+            --laser-blue: #D4AF37; /* Royal Liquid Gold */
+            --laser-blue-hover: #C72C48; /* Elegant Red Rose */
+            --border-dark: #1F2226;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-obsidian);
+            color: var(--text-clinical);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Header Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(11, 11, 12, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-dark);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.4rem;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span { color: var(--laser-blue); }
+
+        .cta-btn {
+            background: var(--laser-blue);
+            color: var(--text-clinical);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s ease;
+        }
+
+        .cta-btn:hover { background: var(--laser-blue-hover); }
+
+        /* Cinematic Hero Section */
+        .hero {
+            position: relative;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+            margin-top: 80px;
+        }
+
+        .cinematic-video-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #111317 0%, #050506 100%);
+            z-index: -1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0.4;
+        }
+
+        .hero-content { max-width: 800px; z-index: 2; }
+        .hero-content h1 { font-size: 4rem; font-weight: 800; letter-spacing: -2px; line-height: 1.1; margin-bottom: 1.5rem; }
+        .hero-content p { font-size: 1.25rem; color: var(--text-muted); margin-bottom: 2rem; max-width: 600px; }
+
+        /* Service Color-Blocked Framework */
+        .services-section { padding: 5rem 5%; }
+        .section-header { margin-bottom: 4rem; }
+        .section-header h2 { font-size: 2.5rem; font-weight: 800; letter-spacing: -1px; }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: #121417;
+            border: 1px solid var(--border-dark);
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            transition: border 0.3s ease;
+        }
+
+        .service-card:hover { border-color: var(--laser-blue); }
+        .service-card h3 { font-size: 1.5rem; margin-bottom: 1rem; font-weight: 600; }
+        .service-card p { color: var(--text-muted); font-size: 1rem; margin-bottom: 1.5rem; }
+
+        /* Persistent Omnipresent Floating Chatbot Panel */
+        #chatbot-root {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 2000;
+        }
+
+        .chatbot-launcher {
+            background: var(--laser-blue);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+        }
+
+        .chatbot-window {
+            position: absolute;
+            bottom: 75px;
+            right: 0;
+            width: 360px;
+            background: #121417;
+            border: 1px solid var(--border-dark);
+            border-radius: 12px;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 12px 36px rgba(0,0,0,0.5);
+        }
+
+        .chatbot-header { background: var(--bg-obsidian); padding: 1.25rem; border-bottom: 1px solid var(--border-dark); font-weight: 600; }
+        .chatbot-body { padding: 1.5rem; min-height: 200px; color: var(--text-muted); font-size: 0.95rem; }
+        
+        .whatsapp-route-btn {
+            display: block;
+            background: #25D366;
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+        .whatsapp-route-btn:hover { opacity: 0.9; }
+    </style>
+
+    <!-- Semantic Search Engine Architecture (JSON-LD Schema Group) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "provider": {
+        "@type": "Organization",
+        "name": "AMINS Global Digital Asset Services",
+        "url": "https://AMINS.com"
+      },
+      "serviceType": "Enterprise Web Architecture & Decoupled Frontend Engineering",
+      "description": "High-scale, micro-frontend system design optimized for maximum conversion velocity, core web vitals supremacy, and headless CMS integrations.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Global"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AMINS<span>.</span></div>
+        <a href="#consultation" class="cta-btn">Initiate Consultation</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="cinematic-video-placeholder" style="opacity: 0.25;">
+                <img src="../assets/images/corporate_office.png" alt="Enterprise Workspace Grid Telemetry" style="width: 100%; height: 100%; object-fit: cover; filter: brightness(0.7) contrast(1.15);">
+            </div>
+            <div class="hero-content">
+                <h1>Engineered Corporate Speed.</h1>
+                <p>We deploy high-performance decoupled frontends, scaling programmatic authority matrix networks, and cognitive workflow architectures.</p>
+                <a href="#services" class="cta-btn" style="background:transparent; border: 1px solid var(--text-clinical);">Explore Capabilities</a>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <div class="section-header">
+                <h2>Our Functional Core Capabilities</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Enterprise Web Engineering</h3>
+                    <p>Transition from sluggish layouts to hyper-optimized modern decoupled stacks hitting zero-defect Core Web Vitals metrics.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Programmatic SEO</h3>
+                    <p>Automate structural visibility matrix maps outperforming competitors on deep intent high-scale search schemas.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Cognitive AI Workflows</h3>
+                    <p>Eliminate organizational overhead using autonomous multi-agent systems and real-time operational database logic syncs.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Omnipresent Chatbot Widget UI Module Component -->
+    <div id="chatbot-root">
+        <div class="chatbot-window" id="chatWindow">
+            <div class="chatbot-header">Cognitive Operations Assistant</div>
+            <div class="chatbot-body">
+                Hello. I can assist you with system onboarding, or route your current browsing session metadata directly to our WhatsApp support dispatch.
+            </div>
+            <a href="#" class="whatsapp-route-btn" id="whatsappBtn">Route to WhatsApp Specialist</a>
+        </div>
+        <div class="chatbot-launcher" id="chatLauncher">
+            <!-- Launcher Visual Dot Accent -->
+            <div style="width: 12px; height: 12px; background: #fff; border-radius: 50%;"></div>
+        </div>
+    </div>
+
+    <!-- Client-Side Runtime Router Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const launcher = document.getElementById('chatLauncher');
+            const windowEl = document.getElementById('chatWindow');
+            const whatsappBtn = document.getElementById('whatsappBtn');
+
+            // Handle UI Panel Visibility Toggle
+            launcher.addEventListener('click', () => {
+                const isHidden = windowEl.style.display === 'none' || windowEl.style.display === '';
+                windowEl.style.display = isHidden ? 'flex' : 'none';
+            });
+
+            // Handle Metadata Handshake to WhatsApp Route API
+            whatsappBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                const targetPhone = "15550198"; // Production Target Endpoint
+                const sessionTelemetry = {
+                    current_path: window.location.href,
+                    timestamp: new Date().toISOString(),
+                    intent_profile: "Commercial Solutions Query"
+                };
+
+                const messagePayload = `Hello AMINS. I am requesting an enterprise consultation. \n\n[Telemetry Context Details]:\n- URL: ${sessionTelemetry.current_path}\n- System Time: ${sessionTelemetry.timestamp}`;
+                
+                const encodedPayload = encodeURIComponent(messagePayload);
+                window.open(`https://wa.me/${targetPhone}?text=${encodedPayload}`, '_blank');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+

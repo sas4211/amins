@@ -1,0 +1,68 @@
+<div>
+  <!-- Chatbot Floating Trigger Button -->
+  <button id="chatbot-trigger-btn" class="chatbot-trigger" aria-label="Open AI Concierge">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+    </svg>
+  </button>
+
+  <!-- Chatbot Drawer Panel -->
+  <div id="chatbot-panel-element" class="chatbot-panel" aria-hidden="true">
+    <div class="chatbot-header">
+      <div class="chatbot-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M12 2v9M8 5h8"></path>
+        </svg>
+        <div>
+          <h4>Cognitive Concierge</h4>
+          <div class="chatbot-status">
+            <span class="status-dot"></span>
+            <span>Autonomous Engine Online</span>
+          </div>
+        </div>
+      </div>
+      <button id="chatbot-close-btn" class="chatbot-close" aria-label="Close chat panel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    
+    <div id="chatbot-messages-container" class="chatbot-messages">
+      <div class="chatbot-message bot">
+        Greetings. I am the local Cognitive Concierge for AMINS. I specialize in mapping decoupled web architectures, high-volume programmatic indexing schemas, and autonomous corporate workflows. How may I scale your platform today?
+      </div>
+    </div>
+    
+    <div class="chatbot-input-container">
+      <div class="chatbot-input-row">
+        <input type="text" id="chatbot-input-field" class="chatbot-input" placeholder="Query custom agent schemas..." aria-label="Chat input message">
+        <button id="chatbot-send-btn" class="chatbot-send" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+      
+      <!-- High-Conversion Escalation to WhatsApp Specialist -->
+      <a href="https://api.whatsapp.com/send?phone=18005550199&text=I%20want%20to%20scale%20our%20enterprise%20systems%20with%20Weband%20Us." 
+         class="chatbot-whatsapp-btn whatsapp-route-btn" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         id="whatsapp-escalate-btn"
+         aria-label="Route query to WhatsApp specialist">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.022-.08-.117-.146-.427-.3a8.136 8.136 0 0 0-1.893-.933c-.386-.145-.668-.073-.914.227L13.3 14.545c-.218.26-.436.292-.764.13a11.66 11.66 0 0 1-2.833-1.748 12.37 12.37 0 0 1-1.958-2.434c-.163-.33-.016-.508.13-.672l.462-.533c.145-.218.2-.386.3-.545c.09-.163.045-.33-.023-.47l-.988-2.38c-.267-.647-.547-.56-.764-.56c-.218 0-.469-.03-.703-.03a1.43 1.43 0 0 0-1.01.46c-.347.386-1.328 1.297-1.328 3.16c0 1.86 1.353 3.66 1.547 3.92c.186.26 2.66 4.07 6.446 5.7c.9.39 1.6.62 2.14.8c.9.29 1.7.25 2.34.15c.7-.1 2.14-.88 2.44-1.73c.3-.85.3-1.58.2-1.72z"/>
+          <path d="M12.003 21c-1.623 0-3.063-.393-4.364-1.157L3 21l1.195-4.482C3.393 15.222 3 13.682 3 12a9 9 0 1 1 9 9zm0-16.5a7.5 7.5 0 1 0 7.5 7.5A7.51 7.51 0 0 0 12.003 4.5z"/>
+        </svg>
+        <span>Route to WhatsApp Specialist</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+
